@@ -1,0 +1,21 @@
+/* Import Google Font untuk aesthetic */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Font aesthetic untuk seluruh body */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar dengan warna pastel (light blue) */
+.navbar-custom {
+    background-color: #f194c7 !important; /* Warna pastel biru muda */
+    color: #333 !important; /* Teks gelap untuk kontras */
+}
+
+/* Jika ingin pink pastel, ganti menjadi: background-color: #FFB6C1 !important; */
+
+/* Styling tambahan untuk navbar */
+.navbar-custom .navbar-brand {
+    font-weight: 600;
+    color: #333333 !important;
+}
